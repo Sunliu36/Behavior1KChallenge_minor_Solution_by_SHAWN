@@ -1,0 +1,1 @@
+{"agent_distance": {"base": 20.170382610213437, "left": 266.60093389566464, "right": 297.15007785322086}, "normalized_agent_distance": {"base": 1.70181449521035, "left": 0.09513741992339081, "right": 0.09508749317560965}, "q_score": {"final": 0.125}, "time": {"simulator_steps": 31616, "simulator_time": 1053.8666666666666, "normalized_time": 0.4999922507591093}}

@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+.env
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Outputs we don't want in git
+outputs/
+checkpoints/
+wandb/
+*.mp4              # videos go to HF, not git
+
+# Local-only logs
+*.log
+
+# Cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Skip the orbax checkpoint shards (they belong in HF model repo, not git)
+*.orbax-checkpoint-tmp-*
+params/d/
