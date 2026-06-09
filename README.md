@@ -1,10 +1,21 @@
 # Pi0.5 + PointCloud SFT for BEHAVIOR-1K Challenge
 
+[![Main Solution](https://img.shields.io/badge/Parent_Repo-Behavior1kChallenge__Solution-blue?logo=github)](https://github.com/Sunliu36/Behavior1kChallenge_Solution_by_SHAWN)
+[![Model](https://img.shields.io/badge/🤗_Model-pi05--pcd--sft--step10k-yellow)](https://huggingface.co/Shawn3636/pi05-pcd-sft-step10k)
+[![Eval Videos](https://img.shields.io/badge/🤗_Videos-eval__results-green)](https://huggingface.co/datasets/codyweilee/behavior-1k-baseline/tree/main/eval_results)
+[![License](https://img.shields.io/badge/License-Apache_2.0-lightgrey)](LICENSE)
+
 > A point-cloud-augmented supervised fine-tuning method built on Pi0.5 for the BEHAVIOR-1K 2025 Challenge.
 
 This repository contains **one of the methods** explored as part of my solution for the BEHAVIOR-1K Challenge.
-For the full solution and other methods, see the parent repository:
-**[TODO: link to your main solution repo]**
+For the full solution and other methods, see the **parent repo**:
+**[Sunliu36/Behavior1kChallenge_Solution_by_SHAWN](https://github.com/Sunliu36/Behavior1kChallenge_Solution_by_SHAWN)**
+
+---
+
+## Method Overview
+
+![Pi0.5 + PCD-augmented SFT on B1K 6-task — method overview, results table, and key insights](docs/figures/method_overview.png)
 
 ---
 
